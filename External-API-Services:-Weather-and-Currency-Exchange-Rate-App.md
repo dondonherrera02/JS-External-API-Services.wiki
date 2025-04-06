@@ -8,7 +8,7 @@ The application also demonstrates **data persistence** using `localStorage` and 
 
 ---
 
-## 🌦️ Feature 1: Current Weather Information (20 Marks)
+## 🌦️ Feature 1: Current Weather Information
 
 ### Description
 The weather section fetches and displays:
@@ -29,7 +29,7 @@ The weather section fetches and displays:
 
 ---
 
-## 💱 Feature 2: Currency Exchange Service (20 Marks)
+## 💱 Feature 2: Currency Exchange Service
 
 ### Description
 This section allows users to convert currencies using real-time exchange rates.
@@ -48,7 +48,7 @@ This section allows users to convert currencies using real-time exchange rates.
 
 ---
 
-## 💾 Feature 3: Data Persistence & Rate Limiting (10 Marks)
+## 💾 Feature 3: Data Persistence & Rate Limiting
 
 ### Description
 To reduce API requests and provide a better user experience, the app:
