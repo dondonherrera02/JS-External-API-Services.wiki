@@ -1,4 +1,4 @@
-# Weather & Currency Exchange Web Application
+
 
 This is a simple web application that showcases two core features:
 - **Live Weather Display** for Calgary using a free weather API.
